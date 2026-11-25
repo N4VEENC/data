@@ -1,0 +1,27 @@
+1. After approving the local request, the locate request disappears from the table it change the status to something like approved or reserved something like that like that loan request 
+
+2. In the loan requests , when i click the details it is showing the dropdown and when i click the full loan review it going to full page so remove the dropdown one it should directly go the full loan review when i click the details in the loan request 
+
+3. Now you are doing two separate things when i click the loan in the in the loan request page you are opening the loan review page , but what i need is to directly open the contract page when i click the loan remove the full loan review part just when i click the loan it should open the contract page of the loan and give me every details in the contract , if you want to keep the loan request review page information in the contract page keep it or else remove it if not needed , and in the contract page there should be no selecting the loan contract dropdown it should automatically show when the loan is clicked then everything in the rest of the page should be also there don't remove anything and their functionality 
+
+4. the contract is closing whenever i switch between different pages in the application, even when i switch between different pages in the application it should stay as in the position when i return to the page 
+
+5. Workflow rules
+Recall reference is supplied by the authorized operator and must be unique.
+Quantity must be positive and not exceed the backend-validated outstanding position.
+The due timestamp should follow the agreement rule and settlement calendar; the backend decides eligibility.
+RELATED FIX / WORKFLOW
+Recall notice & FIX f security status
+All state changes are service-authoritative, confirmed where required, and never retried automatically.
+
+Contract workflows
+Settlement
+Margin & MTM
+Recalls & returns
+Fees & payments
+
+
+remove these things in every pages there is something that is occupying  the right side of the page downside and every page there is something like similar to this there remove these entirely make the layouts and tables occupy the full page instead
+
+6.in the contract page there is settlement , margin & MTM , recalls, charges and payments , contract close everything is there but when i click one it is going to another new page for the filling the form and sending the request for everything, so for that i need modal like layout to open the form and filling and sending the request
+
